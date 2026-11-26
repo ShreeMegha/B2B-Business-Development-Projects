@@ -55,8 +55,7 @@ This repository documents two business-development assignments: targeted B2B lea
 - Potential prospect needs are research hypotheses, not confirmed requirements or purchase intent. Validate company details, contact routes, and any decision-maker information before outreach.
 - Do not treat unverified contact data as verified or send unsolicited bulk outreach. Follow applicable privacy, anti-spam, platform, and organizational rules.
 - Task 2 uses **TechNova Solutions** and **CloudBridge Consulting** as illustrative scenario entities. Commercial figures and terms are proposed examples for the assignment, not actual agreements.
-- The term sheet is an assignment draft and is not a signed contract or legal advice.
-- Update this README with your actual GitHub URL and any demonstrable work completed before publishing.
+
 
 ## Author
-Add your name, course/program, and LinkedIn profile here if appropriate.
+Megha Shree G, B.Tech. Computer Science and Business Systems, www.linkedin.com/in/meghashreeganesan-15122003.
